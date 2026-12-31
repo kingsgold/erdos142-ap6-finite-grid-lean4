@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Erdos #142 Six-Term AP-Free Sets on [1, 148]: k=5, k=6, and All 12 Long-U k=7 Residue Pairs Closed in Lean 4.36.0",
+    "upload_type": "software",
+    "publication_date": "2026-12-31",
+    "creators": [
+      {
+        "name": "Li, Zining",
+        "affiliation": "Independent Researcher"
+      }
+    ],
+    "description": "Pure-Init Lean 4.36.0 finite-grid closure (`r18_pi`, `FlankEnd.lean`, `AfterFlank.lean`) for 6-term AP-free subsets of `[1, 148]`: - Eliminates all **12 ordered long-U `k = 7` residue column pairs** (direct proof + reflection symmetry). - Proves that if three columns each hold 23 points and `U` is a long column with distinct `V >= 20`, then `U <= 6` and total `N <= 95` (exact maximum `95` for `(0,3)` and `(1,3)`). - Corollary `all_long`: if `N >= 96` and three columns hold 23 points each, every long column holds at least `N - 88` points. Limitations: Short-U pairs `(3,0), (3,1), (3,2), (3,4)`, `k = 8..13`, unrestricted `N <= 95/96`, and asymptotic Erdos #142 bounds remain open.",
+    "access_right": "open",
+    "license": "mit-license",
+    "keywords": [
+      "Erdos 142",
+      "arithmetic progressions",
+      "Lean 4",
+      "extremal combinatorics"
+    ],
+    "version": "1.0.0",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/kingsgold/erdos142-ap6-finite-grid-lean4",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ]
+  }
+}

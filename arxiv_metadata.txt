@@ -1,0 +1,7 @@
+Title: Machine-Checked Elimination of Long-U Residue Pairs at k=7 for 6-AP-Free Subsets of [1, 148]
+Authors: Zining Li
+Affiliation: Independent Researcher
+Categories: math.CO (primary); cs.LO (secondary)
+Comments: Lean 4.36.0 pure-Init formalization (895 transitive modules, 1513 theorems, 0 external packages) plus independent C++17 and Python certificate verification. Partial finite-grid obstruction only; (3,0),(3,1),(3,2),(3,4), k=8..13, unrestricted r_6(148), and Erdos #142 remain open.
+License: MIT
+Status: Draft (do not publish)
